@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Heart Disease Prediction</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Heart Disease Prediction</h1>
+    <p>Enter patient details to predict heart disease risk</p>
+
+    <form id="predictionForm">
+        <div class="form-group">
+            <label>Age</label>
+            <input type="number" id="age" required>
+        </div>
+
+        <div class="form-group">
+            <label>Gender</label>
+            <select id="gender">
+                <option value="1">Male</option>
+                <option value="0">Female</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Chest Pain Type</label>
+            <select id="chestPain">
+                <option value="0">Typical Angina</option>
+                <option value="1">Atypical Angina</option>
+                <option value="2">Non-anginal Pain</option>
+                <option value="3">Asymptomatic</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Blood Pressure (mm Hg)</label>
+            <input type="number" id="bp" required>
+        </div>
+
+        <div class="form-group">
+            <label>Cholesterol (mg/dL)</label>
+            <input type="number" id="cholesterol" required>
+        </div>
+
+        <div class="form-group">
+            <label>Max Heart Rate</label>
+            <input type="number" id="heartRate" required>
+        </div>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <div id="result" class="result"></div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
